@@ -1,0 +1,141 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --primary: #2563eb;
+    --primary-dark: #1d4ed8;
+    --success: #16a34a;
+    --danger: #dc2626;
+    --light: #f8fafc;
+    --white: #ffffff;
+    --dark: #1e293b;
+    --gray: #64748b;
+    --border: #e2e8f0;
+    --shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    --radius: 10px;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f4f6f9;
+    color: var(--dark);
+    min-height: 100vh;
+}
+
+.header {
+    background: var(--primary);
+    color: white;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 20px 40px;
+
+    box-shadow: var(--shadow);
+}
+
+.logo h1 {
+    font-size: 28px;
+}
+
+.search-section {
+    display: flex;
+    gap: 15px;
+    align-items: center;
+}
+
+.search-section input,
+.search-section select {
+    padding: 10px 15px;
+    border: none;
+    border-radius: var(--radius);
+    outline: none;
+    font-size: 15px;
+}
+
+.search-section input {
+    width: 280px;
+}
+
+.cart-icon {
+    position: relative;
+    font-size: 32px;
+    cursor: pointer;
+}
+
+#cartCount {
+    position: absolute;
+    top: -8px;
+    right: -10px;
+
+    background: red;
+    color: white;
+
+    width: 22px;
+    height: 22px;
+
+    border-radius: 50%;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.container {
+    display: grid;
+    grid-template-columns: 3fr 1fr;
+    gap: 25px;
+
+    max-width: 1400px;
+
+    margin: 30px auto;
+
+    padding: 0 20px;
+}
+
+.products-section h2 {
+    margin-bottom: 20px;
+}
+
+#loading {
+    text-align: center;
+    padding: 40px;
+    font-size: 22px;
+    color: var(--gray);
+}
+
+button {
+    border: none;
+    cursor: pointer;
+    transition: .3s;
+}
+
+button:hover {
+    opacity: .9;
+}
+
+footer {
+    background: var(--dark);
+    color: white;
+
+    text-align: center;
+
+    padding: 20px;
+
+    margin-top: 40px;
+}
+
+.hidden {
+    display: none;
+}
+
+.text-center {
+    text-align: center;
+}
